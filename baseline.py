@@ -4,7 +4,8 @@
 # - Targeted Receiver drifts toward ball landing location
 # - Two nearest defenders drift toward the Targeted Receiver's predicted path
 # - 10 FPS assumed; dt = 0.1s
-#
+
+
 # Outputs: submission_baseline.csv (id,x,y) matching sample_submission format
 #
 # Usage:
